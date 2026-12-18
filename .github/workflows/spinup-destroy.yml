@@ -13,7 +13,7 @@ env:
   ###############################################
   ### Replace <username> with GitHub username ###
   ###############################################
-  AZURE_WEBAPP_NAME: susu-1010-ttt-app
+  AZURE_WEBAPP_NAME: susu10-10-ttt-app
 
 jobs:
   setup-up-azure-resources:
